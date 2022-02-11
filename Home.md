@@ -1,1 +1,1 @@
-Welcome to the festiwal-swiatla wiki!
+Nasz projekt to **Lampa nienaftowa KPW?**
